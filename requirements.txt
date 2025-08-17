@@ -1,0 +1,11 @@
+customtkinter
+pyotp
+qrcode
+Pillow
+cryptography
+watchdog
+requests
+reportlab
+pystray
+flask
+python-dotenv
